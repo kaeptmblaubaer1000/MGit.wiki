@@ -1,4 +1,4 @@
-# FAQ
+# FAQs
 
 ## Why MGit?
 
