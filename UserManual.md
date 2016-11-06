@@ -7,8 +7,8 @@ If you are new to using Git, you should read a tutorial or two or the first few 
 ## Getting Started
 
 Good starting order is:
-* [Set your name and email](settings)
-* [clone a remote repo](Cloning a repo)
+* [Set your name and email](#settings)
+* [clone a remote repo](#Cloning a repo)
 
 ## Cloning a repo
 
