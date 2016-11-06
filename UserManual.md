@@ -6,17 +6,9 @@ If you are new to using Git, you should read a tutorial or two or the first few 
 
 ## Getting Started
 
-## Settings
-
-### Identifying yourself to Git
-
-You need to set your name and email in the MGit's settings as git needs these to fill in the correct metadata whenever you create a new commit in your local repo.
-
-## Authentication
-
-### HTTPS
-
-### SSH
+Good starting order is:
+* [Set your name and email](settings)
+* [clone a remote repo](Cloning a repo)
 
 ## Cloning a repo
 
@@ -51,3 +43,14 @@ Leaving the "Import as external repo" box **unticked** will have MGit **COPY** t
 
 ## Add a Remote for Repo
 
+## Settings
+
+### Identifying yourself to Git
+
+You need to set your name and email in the MGit's settings as git needs these to fill in the correct metadata whenever you create a new commit in your local repo.
+
+## Authentication
+
+### HTTPS
+
+### SSH
