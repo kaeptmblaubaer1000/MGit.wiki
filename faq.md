@@ -24,11 +24,17 @@ A chat room has been set up on Gitter.
 
 [![Join the chat at https://gitter.im/MGit-Android/Lobby](https://badges.gitter.im/MGit-Android/Lobby.svg)](https://gitter.im/MGit-Android/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
-## How can I use a server with SSL using Self-Signed Certificates?
+## Server Authentication
+
+### How can I use a server with SSL using Self-Signed Certificates?
 
 Adding a root certificate for a self signed certificate is done at the OS level on Android. 
 Instructions for how to do it for Android 4 on-wards can be [found here](http://stackoverflow.com/a/22040887/85472)
  
+### How can I login to Github when I have 2 Factor Authentication enabled?
+
+If you are using 2FA on Github you will need to use a Personal Authentication Token as your password, please see the [Github docs for more details on how to generate a token](https://help.github.com/articles/providing-your-2fa-authentication-code/#when-youll-be-asked-for-a-personal-access-token-as-a-password).
+
 ## I don't have access to or want to use Google Play, can I install MGit another way?
 
 Yes you can side-load MGit by downloading the latest build (or older build) for the [releases page here on Github](https://github.com/maks/MGit/releases)
