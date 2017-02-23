@@ -35,6 +35,26 @@ Instructions for how to do it for Android 4 on-wards can be [found here](http://
 
 If you are using 2FA on Github you will need to use a Personal Authentication Token as your password, please see the [Github docs for more details on how to generate a token](https://help.github.com/articles/providing-your-2fa-authentication-code/#when-youll-be-asked-for-a-personal-access-token-as-a-password).
 
+
+### How do I use a SSH certificate?
+
+Using ssh with a private key **with no password**, the url syntax is: 
+`git@github.com:username/my-repo-name.git`
+
+The "local path" is the folder name that the repo will get **within** the set root folder for MGit's repos. This can be changed in MGit's settings.
+
+Importing a private ssh key can be done in MGit's settings also. Unfortunately the UI is not very good at the moment, what you need to do to select the private ssh key file is press the menu button:
+
+![mgit-ssh](https://cloud.githubusercontent.com/assets/71999/23107724/8a436d8e-f756-11e6-8694-752f0e5f063a.png)
+
+then navigate to the file in your devices file-system and click on it to select it, If you accidentally add an incorrect file, you can remove it from the list of private key files but long pressing on it and then pressing the delete (rubbish bin) menu item.
+
+Unfortunately MGit does not yet support SSH private keys that are password protected but I've bumped that issue to the top of my todo list (#66) as its been so widely requested.
+
+You can also use a username & password with SSH, but in this case you need to include the username in the URL (there is an outstanding issue to fix this also #41) so the syntax you need for that is:
+`ssh://username@server.com/path/to/repository`
+
+
 ## I don't have access to or want to use Google Play, can I install MGit another way?
 
 Yes you can side-load MGit by downloading the latest build (or older build) for the [releases page here on Github](https://github.com/maks/MGit/releases)
